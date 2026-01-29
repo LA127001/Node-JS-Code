@@ -1,1 +1,27 @@
-# Node-JS-Code
+## Node.js Course Topics
+
+- Introduction: Why Node.js & What is Node.js
+- Node.js Setup (Windows / Mac)
+- First Node.js App (Hello World)
+- Important Points & Role of Node.js
+- Node.js Fundamentals
+- Core Modules & Global Object
+- Creating Server using HTTP Module
+- package.json & npm
+- Nodemon
+- Simple API & Request Parameters
+- Serving HTML Files
+- Synchronous vs Asynchronous Programming
+- How Node.js Works (Event Loop)
+- Modules & Custom Modules
+- Express.js Setup
+- How Express.js Works
+- Rendering HTML, CSS & Handling 404 Pages
+- Middleware (Basic & Examples)
+- Built-in Middleware
+- MongoDB Basics
+- Connecting MongoDB (Native Driver)
+- Mongoose (CRUD: GET, POST, PUT, DELETE)
+- Fixing CORS
+- MongoDB Atlas
+- Adding TypeScript to Node.js App
